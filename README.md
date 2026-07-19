@@ -152,6 +152,12 @@ Explore open-source SaaS projects across diverse domains:
 
 ---
 
+### **CRM & Sales**
+
+1. [Warpdrive](https://github.com/sneg55/warpdrive) - Self-hosted CRM for sales and business development, an alternative to Pipedrive (MIT).
+
+---
+
 ### **Data & Visualization**
 
 1. [Metabase](https://github.com/metabase/metabase) - Business intelligence platform (AGPL-3.0).  
